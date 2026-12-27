@@ -34,4 +34,4 @@ yarn build
 
 ## LICENSE
 
-MIT
+idealclover 的原创部分采用 [MITNC-1.0](./LICENSE)。其他贡献者此前按 MIT 提交的内容仍适用 MIT，第三方素材沿用各自条款。详见[第三方声明](./THIRD-PARTY-NOTICES.md)。
